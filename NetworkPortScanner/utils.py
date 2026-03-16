@@ -1,0 +1,6 @@
+services = {
+    21: "FTP",
+    22: "SSH",
+    80: "HTTP",
+    443: "HTTPS"
+}
